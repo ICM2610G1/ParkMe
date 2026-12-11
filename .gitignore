@@ -1,58 +1,33 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
-=======
-=======
->>>>>>> 55a3899c187e427b4c40b77a05eddbe3f5ce0cd2
-# Gradle files
+# Gradle
 .gradle/
 build/
+*.iml
 
-# Local configuration file (sdk path, etc)
+# Configuración local y secretos
 local.properties
+google-services.json
+*.jks
+*.keystore
+.env
 
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
+# Android Studio
+.idea/
 captures/
 .externalNativeBuild/
 .cxx/
 *.aab
 *.apk
 output-metadata.json
-
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
-*.keystore
-
-# Google Services (e.g. APIs or Firebase)
-google-services.json
-
-# Android Profiling
 *.hprof
-<<<<<<< HEAD
->>>>>>> 6d00b37965b084e28f5adfdd8d4a2cc820d584c7
-=======
->>>>>>> 55a3899c187e427b4c40b77a05eddbe3f5ce0cd2
+
+# Cloud Functions
+node_modules/
+firecast/functions/lib/
+
+# Sistema y herramientas
+*.log
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
